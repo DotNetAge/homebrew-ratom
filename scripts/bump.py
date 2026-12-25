@@ -32,8 +32,8 @@ TEMPLATE = '''class Ratom < Formula
   end
 
   test do
-    # 无参数运行会打印用法并以 1 退出，足以证明二进制可执行
-    assert_match "用法", shell_output("#{{bin}}/ratom", 1)
+    # 用法打到 stderr，且无参数时会读 stdin：重定向 /dev/null 防挂，并合并 stderr 再断言
+    assert_match "用法", shell_output("#{{bin}}/ratom </dev/null 2>&1", 1)
   end
 end
 '''
