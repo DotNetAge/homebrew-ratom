@@ -1,0 +1,38 @@
+name: Bump ratom
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "ratom 版本（留空取最新 Release）"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    name: 生成 Formula
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION_INPUT: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: 按最新 Release 重写 Formula/ratom.rb
+        run: python3 scripts/bump.py
+
+      - name: 有变化才提交
+        run: |
+          set -eu
+          if git diff --quiet -- Formula/ratom.rb; then
+            echo "Formula 无变化"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -am "bump: $(grep -m1 'version \"' Formula/ratom.rb)"
+          git push
