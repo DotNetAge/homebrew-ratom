@@ -1,28 +1,28 @@
 class Ratom < Formula
   desc "Minimal, embeddable Agent Harness library and CLI"
   homepage "https://github.com/DotNetAge/ratom"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.0/ratom-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e55024ef6b07b8dea1e1a98a7f3921b19dcfe4b83e9271bad7a9c9f38838bfd4"
+      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.1/ratom-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "2c60816be66d74e3b985f46244bcfd36dd634403a55f8bb594ba47b3e81cd106"
     end
     on_intel do
-      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.0/ratom-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "edcb0d6f9bbaffe2503d1976f3c29e915019783f8b6c8a1b818483a8b4e158dc"
+      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.1/ratom-0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "fbde0a626ced290827b42fc731883a0ac176d6bc89c7c4362303aa3aab11af81"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.0/ratom-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f8c998e864cedeb80d5569118e802ede6d13ab3c400ae4f6715258a089965037"
+      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.1/ratom-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c67359ae6c180bbbaade9391920d1809830df87181064a51c4b2a288b8592aa2"
     end
     on_intel do
-      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.0/ratom-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3f7664cae4c0591be0606541a2bc0e9d00e952fe5f11680bd6e9dff5d3d485c2"
+      url "https://github.com/DotNetAge/ratom/releases/download/v0.2.1/ratom-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "37b725aee3b2a6bbd438792ff681955c3ef0a0bf0c301f22c6c7ebebbd770c61"
     end
   end
 
