@@ -18,11 +18,11 @@ class Ratom < Formula
   on_linux do
     on_arm do
       url "https://github.com/DotNetAge/ratom/releases/download/v0.2.0/ratom-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d161f866dc14e98adf1228ea223fe85fb55be665bc60e11d88723d66063acc66"
+      sha256 "f8c998e864cedeb80d5569118e802ede6d13ab3c400ae4f6715258a089965037"
     end
     on_intel do
       url "https://github.com/DotNetAge/ratom/releases/download/v0.2.0/ratom-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a903d737eef90273ce4fa22557d627d604df79af666cd233272f449bfff127f0"
+      sha256 "3f7664cae4c0591be0606541a2bc0e9d00e952fe5f11680bd6e9dff5d3d485c2"
     end
   end
 
